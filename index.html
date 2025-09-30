@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Temesgen Portfolio</title>
+  <link rel="stylesheet" href="./styles/styles.css">
+  <link rel="icon" type="image/png" href="./asset/portfolio.png">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <section>
+    <a id="upp"></a>
+    <div class="navbar-display">
+      <div class="navbar">
+        <a href="#upp">Home</a>
+        <a href="#case">Case Study</a>
+        <a href="#recent">Recent Work</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hero -->
+  <section class="display">
+    <div class="display-text">
+      <h1>Teme Meles</h1>
+      <p>Aspiring Software Engineer with a passion for building functional, modern, and user-friendly applications.</p>
+      <a href="#case"><button class="btn">Let's Start →</button></a>
+    </div>
+    <img src="asset/croped pic2.png" alt="" width="290px" style="border-radius: 20rem; animation: float 2.5s ease-in-out infinite;">
+    <style>
+      @keyframes float {
+        0% { transform: translateY(0); }
+        50% { transform: translateY(-20px); }
+        100% { transform: translateY(0); }
+      }
+    </style>
+  </section>
+
+  <!-- Case Studies -->
+  <section class="case-studies">
+    <h1 id="case">Case Studies</h1>
+    <p>Here are some highlighted projects that showcase my growth and expertise in software development.</p>
+  </section>
+
+  <!-- Projects -->
+  <section class="project-item">
+    <div class="project-text">
+      <h2>Tic Tac Toe Game</h2>
+      <p>A fun and interactive Tic Tac Toe game built with modern web technologies.</p>
+      <button class="second-btn" onclick="openModal('ticTacToeModal')">View Project →</button>
+    </div>
+    <img src="asset/TIC TAC TOE.png" alt="" width="350" style="border-radius: 2rem;">
+  </section>
+
+  <section class="project-item">
+    <img src="asset/WEATHER.png" alt="" width="400" style="border-radius: 2rem;">
+    <div class="project-text">
+      <h2>Simple Weather</h2>
+      <p>A simple weather application providing real-time data using modern APIs.</p>
+      <button class="second-btn" onclick="openModal('weatherModal')">← View Project</button>
+    </div>
+  </section>
+
+  <section class="project-item">
+    <div class="project-text">
+      <h2>Simple Note</h2>
+      <p>A note-taking application built with efficiency and simplicity in mind.</p>
+      <button class="second-btn" onclick="openModal('noteModal')">View Project →</button>
+    </div>
+    <img src="asset/note.jpeg" alt="" width="400" style="border-radius: 2rem;">
+  </section>
+
+  <section class="project-item">
+    <img src="asset/student DB.jpeg" alt="" width="450" style="border-radius: 2rem;">
+    <div class="project-text">
+      <h2>Student Database System</h2>
+      <p>A student management system to handle academic records with ease.</p>
+      <button class="second-btn" onclick="openModal('studentDbModal')">← View Project</button>
+    </div>
+  </section>
+
+  <!-- Modal Windows -->
+  <!-- Tic Tac Toe Modal -->
+  <div id="ticTacToeModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('ticTacToeModal')">&times;</span>
+      <h2>Tic Tac Toe Game</h2>
+      <img src="asset/TIC TAC TOE.png" alt="Tic Tac Toe Game">
+      
+      <div class="project-details">
+        <h3>Project Overview</h3>
+        <p>An interactive and fun Tic Tac Toe game that brings the classic paper-and-pencil game to the digital world. Built with modern web technologies, this project demonstrates clean code practices and engaging user interface design.</p>
+        
+        <h3>Key Features</h3>
+        <p>• Two-player gameplay with turn-based mechanics<br>
+           • Real-time win detection and game state management<br>
+           • Responsive design that works on all devices<br>
+           • Clean, intuitive user interface<br>
+           • Reset functionality for multiple games</p>
+        
+        <h3>Technologies Used</h3>
+        <div class="tech-stack">
+          <span class="tech-tag">HTML5</span>
+          <span class="tech-tag">CSS3</span>
+          <span class="tech-tag">Flask</span>
+          <span class="tech-tag">Responsive Design</span>
+        </div>
+        
+        <h3>Development Insights</h3>
+        <p>This project helped me understand game logic implementation, DOM manipulation, and creating engaging user experiences. The challenge was implementing efficient win-detection algorithms and maintaining clean, readable code.</p>
+      </div>
+      
+      <div class="project-links">
+        <a href="#" class="modal-btn">Live Demo</a>
+        <a href="https://github.com/tememeles" class="modal-btn secondary" target="_blank">View Code</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Weather App Modal -->
+  <div id="weatherModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('weatherModal')">&times;</span>
+      <h2>Simple Weather App</h2>
+      <img src="asset/WEATHER.png" alt="Weather Application">
+      
+      <div class="project-details">
+        <h3>Project Overview</h3>
+        <p>A clean and efficient weather application that provides real-time weather data for any location worldwide. The app demonstrates API integration skills and modern web development practices.</p>
+        
+        <h3>Key Features</h3>
+        <p>• Real-time weather data from reliable APIs<br>
+           • Location-based weather forecasting<br>
+           • Beautiful, intuitive user interface<br>
+           • Responsive design for all devices<br>
+           • Current conditions and extended forecasts</p>
+        
+        <h3>Technologies Used</h3>
+        <div class="tech-stack">
+          <span class="tech-tag">HTML5</span>
+          <span class="tech-tag">CSS3</span>
+          <span class="tech-tag">Flask</span>
+          <span class="tech-tag">Weather API</span>
+          <span class="tech-tag">JSON</span>
+        </div>
+        
+        <h3>Development Insights</h3>
+        <p>This project enhanced my skills in API integration, asynchronous JavaScript, and handling external data sources. Key challenges included error handling for API requests and creating a smooth user experience.</p>
+      </div>
+      
+      <div class="project-links">
+        <a href="#" class="modal-btn">Live Demo</a>
+        <a href="https://github.com/tememeles" class="modal-btn secondary" target="_blank">View Code</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Note App Modal -->
+  <div id="noteModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('noteModal')">&times;</span>
+      <h2>Simple Note Application</h2>
+      <img src="asset/note.jpeg" alt="Note Taking Application">
+      
+      <div class="project-details">
+        <h3>Project Overview</h3>
+        <p>A streamlined note-taking application designed for efficiency and simplicity. This project focuses on local storage management and creating an intuitive user experience for digital note-taking.</p>
+        
+        <h3>Key Features</h3>
+        <p>• Create, edit, and delete notes seamlessly<br>
+           • Local storage for persistent data<br>
+           • Search and filter functionality<br>
+           • Clean, distraction-free interface<br>
+           • Auto-save functionality</p>
+        
+        <h3>Technologies Used</h3>
+        <div class="tech-stack">
+          <span class="tech-tag">HTML5</span>
+          <span class="tech-tag">CSS3</span>
+          <span class="tech-tag">Flask</span>
+          <span class="tech-tag">SQLalchemy</span>
+          <span class="tech-tag">DOM Manipulation</span>
+        </div>
+        
+        <h3>Development Insights</h3>
+        <p>This project strengthened my understanding of browser storage mechanisms, data persistence, and creating efficient CRUD operations. The focus was on user experience and data reliability.</p>
+      </div>
+      
+      <div class="project-links">
+        <a href="#" class="modal-btn">Live Demo</a>
+        <a href="https://github.com/tememeles" class="modal-btn secondary" target="_blank">View Code</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Student Database Modal -->
+  <div id="studentDbModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('studentDbModal')">&times;</span>
+      <h2>Student Database System</h2>
+      <img src="asset/student DB.jpeg" alt="Student Database System">
+      
+      <div class="project-details">
+        <h3>Project Overview</h3>
+        <p>A comprehensive student management system designed to handle academic records with ease and efficiency. This project demonstrates database design principles and full-stack development capabilities.</p>
+        
+        <h3>Key Features</h3>
+        <p>• Student registration and profile management<br>
+           • Grade tracking and academic records<br>
+           • Search and filter student database<br>
+           • Data export and reporting features<br>
+           • Secure user authentication</p>
+        
+        <h3>Technologies Used</h3>
+        <div class="tech-stack">
+          <span class="tech-tag">HTML5</span>
+          <span class="tech-tag">CSS3</span>
+          <span class="tech-tag">Flask</span>
+          <span class="tech-tag">Database</span>
+          <span class="tech-tag">CRUD Operations</span>
+        </div>
+        
+        <h3>Development Insights</h3>
+        <p>This project provided valuable experience in database design, data relationships, and building scalable applications. Key challenges included implementing efficient search algorithms and ensuring data integrity.</p>
+      </div>
+      
+      
+      <div class="project-links">
+        <a href="#" class="modal-btn">Live Demo</a>
+        <a href="https://github.com/tememeles" class="modal-btn secondary" target="_blank">View Code</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Recent Work -->
+  <section class="case-studies">
+    <h1 id="recent">Recent Work</h1>
+    <p>These are my most recent projects under development and experimentation.</p>
+  </section>
+
+  <section class="work">
+    <div class="work-item">
+      <img src="asset/underconstruction.jpeg" alt="" width="100%" style="border-radius: 1rem;">
+      <h2>Flask App (Under Construction)</h2>
+      <p>A Flask-based application currently in progress.</p>
+      <!-- <button class="third-btn">Know More →</button> -->
+    </div>
+
+    <div class="work-item">
+    <img src="data:image/png;base64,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" alt="" width="70%" style="border-radius: 1rem;">
+      <h2>Kapee-Shop website (Under Construction)</h2>
+      <p>An Ecommerce Kappe-Shop website currently in progress.</p>
+      <!-- <button class="third-btn">Know More →</button> -->
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="case-studies">
+    <h1 id="contact">Get in Touch</h1>
+    <p>Have a project in mind or just want to say hello? Reach out!</p>
+  </section>
+
+  <section class="message">
+    <form action="https://formspree.io/f/mgvnkyql" method="POST">
+      <div>
+        <label for="name">Name</label><br>
+        <input class="input" type="text" id="name" name="name" required>
+      </div>
+
+      <div>
+        <label for="email">Email</label><br>
+        <input class="input" type="email" id="email" name="email" required>
+      </div>
+
+      <div>
+        <label for="message">Message</label><br>
+        <textarea id="message" name="message" class="textarea" required></textarea>
+      </div>
+      <button class="btn-submit" type="submit">Submit</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>Contact Info</h3>
+        <p><strong>Phone:</strong> <a href="tel:+1234567890">+250795469743</a></p>
+        <p><strong>Email:</strong> <a href="mailto:tememeles24@gmail.com">tememeles24@gmail.com</a></p>
+        <p><strong>Location:</strong> Gashora, Rwanda</p>
+      </div>
+      
+      <div class="footer-section">
+        <h3>Professional</h3>
+        <p><strong>Role:</strong> Aspiring Software Engineer</p>
+        <p><strong>Specialization:</strong> Full-Stack Development </p>
+        <p><strong>Available for:</strong> Freelance & Full-time</p>
+      </div>
+      
+      <div class="footer-section">
+        <h3>Let's Connect</h3>
+        <p>Ready to collaborate on your next project?</p>
+        <p>Feel free to reach out through any platform!</p>
+        <p><strong>Response Time:</strong> Within 24 hours</p>
+      </div>
+    </div>
+    
+    <div class="icons">
+      <a href="https://github.com/tememeles" target="_blank" class="icon-wrapper">
+        <img class="icons-item" src="asset/github logo.png" alt="GitHub">
+      </a>
+      <a href="mailto:tememeles24@gmail.com" class="icon-wrapper">
+        <img class="icons-item" src="asset/gmail-logo.png" alt="Gmail">
+      </a>
+      <a href="https://www.instagram.com/tememeles" target="_blank" class="icon-wrapper">
+        <img class="icons-item" src="asset/instagram logo.jpeg" alt="Instagram">
+      </a>
+      <a href="mailto:tememeles24@yahoo.com" class="icon-wrapper">
+        <img class="icons-item" src="asset/yahoo logo.png" alt="Yahoo Mail">
+      </a>
+    </div>
+    
+    <div class="copyright">
+      <p>&copy; 2025 Teme Meles. All rights reserved. | Designed with ❤️ for innovation</p>
+    </div>
+  </footer>
+
+  <script>
+    // Modal Functions
+    function openModal(modalId) {
+      document.getElementById(modalId).style.display = 'block';
+      document.body.style.overflow = 'hidden'; // Prevent background scrolling
+    }
+
+    function closeModal(modalId) {
+      document.getElementById(modalId).style.display = 'none';
+      document.body.style.overflow = 'auto'; // Restore scrolling
+    }
+
+    // Close modal when clicking outside of it
+    window.onclick = function(event) {
+      if (event.target.classList.contains('modal')) {
+        event.target.style.display = 'none';
+        document.body.style.overflow = 'auto';
+      }
+    }
+
+    // Close modal with Escape key
+    document.addEventListener('keydown', function(event) {
+      if (event.key === 'Escape') {
+        const modals = document.querySelectorAll('.modal');
+        modals.forEach(modal => {
+          if (modal.style.display === 'block') {
+            modal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+          }
+        });
+      }
+    });
+  </script>
+
+</body>
+</html>
